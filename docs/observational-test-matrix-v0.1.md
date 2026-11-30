@@ -152,6 +152,8 @@ Peer-reviewter Nullkanal: 85Rb/87Rb-Atominterferometrie auf der China Space Stat
 
 AVI-P: kein T1-T4-Trigger. Der Kanal ist als zukünftiger Constraint relevant, falls eine unabhängig definierte Erweiterung eine kompositions-/isotopenabhängige lokale Gravitationsresponse vorhersagt.
 
+Ergänzung 30.11.2026 (EXT-NOXIA-AVI-20261129-002): Der Kältestand eines Rb-87-Kondensats auf Tiangong (effektive Temperatur der Atomwolke etwa 10 pK; Xiong et al., *Science* 2026, DOI 10.1126/science.aea5324, Fallbeschreibung `noxiagame/docs/ssf-tiangong-picokelvin-bec-learning-path.md`, Studientext dort noch nicht gelesen) ist Plattformtechnik: Kältere, langsamer expandierende Wolken erlauben längere Freifall- und Interferometerzeiten und damit künftig schärfere Nullkanäle dieser Art. Er ist selbst keine Messung einer Gravitations- oder Ratenobservable und kein neuer OBS-Eintrag; neu aufzunehmen ist erst eine daraus hervorgehende WEP- oder Gravimetriemessung mit Fehleranalyse.
+
 Verbindlich:
 
 > **Precision null channels constrain extensions before they can support them.**
