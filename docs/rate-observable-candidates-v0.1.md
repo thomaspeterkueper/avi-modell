@@ -86,6 +86,14 @@ Meteoriten-Datierungen und insbesondere der natürliche Oklo-Reaktor liefern sta
 
 Priorität: **mittel**.
 
+### Messmodell-Hinweis: Einzelereignis → Rate → Zustandsgröße
+
+Ergänzt am 30.11.2026 (EXT-NOXIA-AVI-20261129-003). Zählkanäle wie Zerfallsraten folgen derselben Messkette wie ein Labor-Beispiel aus der levitierten Optomechanik: Eine laser-levitierte Silika-Nanokugel registriert einzelne Stöße schwerer Gasteilchen (Kr, Xe, SF₆); aus der Ereignisrate folgt der Partialdruck, aus der Impulsverteilung die Gassorte (Tseng et al., *Phys. Rev. Lett.* 2026, DOI 10.1103/xtzh-6t1f; Fallbeschreibung `noxiagame/docs/ssf-nanoparticle-single-gas-collisions-learning-path.md`, Studientext dort noch nicht gelesen). Standardphysik, kein AVI-Test. Übertragbar sind drei Punkte:
+
+- **[D]** Erst ein Kanalmodell (Wirkungsquerschnitt, Nachweiseffizienz, Totzeit) macht aus einer gezählten Rate eine Zustandsgröße; es gehört zum Kanalzustand C_k (`docs/residual-space-gate-v0.1.md` §5).
+- **[D]** Untergrundereignisse (beim Beispiel: Restgasstöße, die bei Dunkle-Materie-Suchen mit levitierten Teilchen selbst Untergrund sind) müssen vor der Ratenbildung modelliert und abgezogen werden, nicht danach im Residuum.
+- **[R]** Bei kleinen Zählraten begrenzt die Poisson-Statistik die Ratengenauigkeit; die Unsicherheit eines Verhältnisses `O = Γ_i/Γ_j` enthält beide Zählfehler.
+
 ## 5. Kandidat C — Chemische und biologische Raten
 
 ### Observable
