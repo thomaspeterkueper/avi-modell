@@ -136,6 +136,17 @@ Damit gilt die Reihenfolge
       -> residual
       -> erst danach mögliche extra-state hypothesis ξ.
 
+### 6a. Methodisches Analogon: GRAIL-Schwerefeld und Lavaröhren-Kandidaten (kein AVI-Test)
+
+Ergänzt am 30.11.2026 (EXT-NOXIA-AVI-20261129-001). Der Fall ist Standard-Gravimetrie und hat keinen Bezug zu ξ, Φ oder X_global. Er wird nur als Lehrbeispiel dafür geführt, warum §3, §5 und §6 nötig sind. Grundlage ist die Fallbeschreibung `noxiagame/docs/ssf-moon-lava-tubes-grail-learning-path.md` (Losarcos & Dombard, *Icarus* 2026, DOI 10.1016/j.icarus.2026.117396; Studientext dort noch nicht gelesen).
+
+- **[R] Mehrdeutigkeit des Residuums:** Ein längliches Massendefizit in der Bouguer-Anomalie passt zu einem Hohlraum, aber ebenso zu dichteärmerem Gestein. Das Residuum legt die Ursache nicht fest – wie hier: r_k ≠ 0 ist kein Beleg für eine bestimmte Zusatzursache (§3).
+- **[R] Auflösungsgrenze:** Die effektive Auflösung des Schwerefeldmodells (etwa 6 km) ist größer als die modellierten Hohlraumbreiten. Die abgeleiteten Maße sind deshalb Modellparameter unter einer angenommenen Geometrie und Überdeckung, keine Messwerte – entsprechend dem Unterschied zwischen einer zulässigen Rekonstruktion und Y_true (§6).
+- **[R] Abhängigkeit von der Nachbearbeitung:** Wird zu viel großräumiger Signalanteil entfernt, verschwindet das Signal; Streifenartefakte erschweren die Deutung einzelner Kandidaten. Filter- und Korrekturschritte gehören zum Kanalzustand C_k (§5) und müssen vor der Residuenbildung festgelegt sein.
+- **[D] Übertragbare Kontrolle:** Ein Signal zählt nur, wenn es über mehrere Auflösungen und Auswertungswege stabil bleibt und eine konkurrierende Standarderklärung (hier: Dichtevariation) ausdrücklich geprüft ist. Für AVI-Residuen gilt dieselbe Mindestforderung zusätzlich zu §7.
+
+Nicht übernommen: Werte, Kandidatenorte und Deutungen aus der Studie; sie bleiben in KG/SSF/NOXIA.
+
 ## 7. Mindestanforderungen an RS2
 
 Ein RS2-Kandidat wird nur zugelassen, wenn alle folgenden Bedingungen erfüllt sind:
