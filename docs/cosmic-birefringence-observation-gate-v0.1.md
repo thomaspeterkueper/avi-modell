@@ -13,6 +13,19 @@ Primärquelle: Lonappan, Keating & Arnold, *Differential Polarization Calibratio
 
 Der Messwert wird in AVI ausschließlich als **conditional observational anchor** geführt. Er ist weder Nachweis neuer Physik noch Evidenz für AVI. Instrumentelle Winkelkalibration, galaktische Vordergründe und das vollständige QFT+GR/ΛCDM-Nullmodell müssen vor jedem AVI-Residualclaim modelliert werden.
 
+## Verifikationsblock: bedingter Anker, Datenabhängigkeit und Systematikstatus
+
+Ergänzt am 13.12.2026 (Anlass `EXT-KG-AVI-20261209-002`, Grundlage Research Candidate `RES-20261007-D6D8ABE3`; Details und Quellen im [`CB-1-Referenzannex v0.1`](cb-1-reference-annex-v0.1.md)). **Vor jedem AVI-Residualclaim in CB-1 ist dieser Status zu prüfen.**
+
+| # | Prüfpunkt | Status |
+|---|---|---|
+| V1 | β = 0.37 ± 0.12° (Lonappan, Keating & Arnold 2026) | **bedingte Common-Mode-Rekonstruktion** auf denselben acht Planck-NPIPE-Detector-Set-Maps wie die Minami-Komatsu-Inferenz; nach Angabe der Autoren keine unabhängige Datenbestätigung und keine unabhängige absolute β-Messung |
+| V2 | Echte Datenunabhängigkeit | nur **ACT DR6** (β = 0.215° ± 0.074°) und **ACT×Planck-Kreuzspektren** (β = 0.277° ± 0.057°); beide liegen unter dem Planck-Anker. Gestützt sind damit Vorzeichen und Größenordnung, **nicht** der Wert 0.37° |
+| V3 | Planck vs. ACT | die unabhängig abgeleiteten konstanten Rotationswinkel (α+β) aus Planck und ACT weichen um **> 3σ** ab (Yin et al. 2026, JCAP 09/130) – **unaufgelöste Systematik** |
+| V4 | Planck map-space | Sullivan et al. 2025: β = 0.46° ± 0.04° (stat) ± 0.28° (syst), wegen dominierender Miskalibrationssystematik **mit keiner Paritätsverletzung konsistent** – **unaufgelöste Systematik** |
+| V5 | Absoluter β-Anker | **existiert nicht**: Die α↔β-Entartung wird nur modellabhängig gebrochen (Foreground-EB bzw. Optikmodell-Priors); BICEP3 gibt keine β-Grenze |
+| V6 | Folgerung | Die intrinsische/kosmische Herkunft des Signals ist **nicht etabliert**. Der bedingte Anker wird nicht zu Evidenz aufgewertet; kein Datenfit; Signifikanzen werden nicht ohne Korrelationsmodell kombiniert. CB-1B1 bleibt **BLOCKED** |
+
 ## Neuer AVI-Beobachtungskanal
 
 Ein zusätzlicher AVI-Zustand darf nur dann mit CMB-Polarisation gekoppelt werden, wenn die Kopplung unabhängig vom beobachteten β präregistriert und aus dem aktiven O1-minimal-/Operator-Minimality-Pfad motiviert wird.

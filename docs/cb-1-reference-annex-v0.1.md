@@ -2,7 +2,7 @@
 
 **Stand:** 13. Dezember 2026  
 **Status:** Referenzannex zum [`Cosmic Birefringence Observation Gate v0.1`](cosmic-birefringence-observation-gate-v0.1.md) – **externe Literatur, keine AVI-Evidenz**, keine Kanonänderung, kein β-Fit  
-**Anlass:** [`EXT-KG-AVI-20261209-001`](../external-tasks/done/EXT-KG-AVI-20261209-001.md)  
+**Anlass:** [`EXT-KG-AVI-20261209-001`](../external-tasks/done/EXT-KG-AVI-20261209-001.md), [`EXT-KG-AVI-20261209-002`](../external-tasks/done/EXT-KG-AVI-20261209-002.md)  
 **Grundlage:** Research Candidate `RES-20261007-D6D8ABE3` in `kueper-knowledge-graph/research/candidates/` (nicht-kanonisch, recherchiert 07.10.2026)
 
 ## 1. Zweck und Grenze
@@ -91,6 +91,20 @@ Vor jedem Residualclaim (AVI oder andere BSM-Physik) abzuziehen bzw. zu marginal
 
 **Status des Nullmodells:** publiziert, aber selbst **nicht vollständig gelöst** [S6], [S9]. Siehe Verifikationsblock im [Gate](cosmic-birefringence-observation-gate-v0.1.md#verifikationsblock-bedingter-anker-datenabhängigkeit-und-systematikstatus).
 
+### 4.1 Verifikationsblock zum Register (EXT-KG-AVI-20261209-002)
+
+Das Register ist auf den aktuellen Datenstand angewandt **nicht abgeschlossen**. Offene Punkte, die vor jedem Residualclaim zu prüfen sind:
+
+| # | Punkt | Betroffener Block | Status |
+|---|---|---|---|
+| R1 | Planck-vs-ACT-Tension: konstante Rotationswinkel (α+β) weichen um > 3σ ab [S9] | N1, N2, N3 | unaufgelöst – Ursache (Foreground-EB-Modell, absolute Kalibration oder Statistik) offen |
+| R2 | Planck map-space mit keiner Paritätsverletzung konsistent (0.46° ± 0.04° ± 0.28°) [S6] | N1, N6 | unaufgelöst – Miskalibrationssystematik dominiert |
+| R3 | Kein unabhängiger absoluter β-Anker; BICEP3 ohne β-Grenze [S12] | N1 | offen – α↔β nur modellabhängig gebrochen |
+| R4 | β = 0.37 ± 0.12° teilt die Rohdaten mit der MK-Inferenz [S7L] | N2 | bedingter Anker, keine unabhängige Bestätigung |
+| R5 | Unabhängige Daten (ACT DR6 0.215° ± 0.074°; ACT×Planck 0.277° ± 0.057°) [S7], [S8] liegen unter dem Planck-Anker; Eskilt 2026 hängt an Instrument-Priors | N1, N4 | Vorzeichen/Größenordnung gestützt, Wert nicht |
+
+Gleichlautender Block im [Gate](cosmic-birefringence-observation-gate-v0.1.md#verifikationsblock-bedingter-anker-datenabhängigkeit-und-systematikstatus) (V1–V6).
+
 **Kill-Kriterien (aus dem Register):** Ein Residuum, das sich durch eine Kombination von N1–N6 innerhalb ihrer publizierten Unsicherheiten erklären lässt, ist kein Residuum. Ein Residuum, das nur in einer Rohdatenfamilie auftritt (z. B. nur Planck NPIPE), ist als systematikverdächtig zu führen.
 
 ## 5. CB-1B0 – modellunabhängige Transferrelationen
@@ -164,4 +178,4 @@ Kürzel wie im Research Candidate `RES-20261007-D6D8ABE3`; vollständige bibliog
 
 ## Revision
 
-- v0.1 (13.12.2026): angelegt aus `RES-20261007-D6D8ABE3` für EXT-KG-AVI-20261209-001 – Claude (Ökosystem-Kreislauf).
+- v0.1 (13.12.2026): angelegt aus `RES-20261007-D6D8ABE3` für EXT-KG-AVI-20261209-001; §4.1 Verifikationsblock für EXT-KG-AVI-20261209-002 – Claude (Ökosystem-Kreislauf).
