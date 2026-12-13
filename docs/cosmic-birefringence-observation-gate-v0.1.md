@@ -47,3 +47,5 @@ Status: **HOLD / theory-gated** bis Operator Minimality Gate eine zulässige Kop
 - CB-1C: Nullmodell- und Systematikregister (Kalibration, foreground EB, leakage).
 - CB-1D: isotropic-vs-anisotropic discriminator und Falsifikationskriterien.
 - CB-1E: Datenmatrix Planck/ACT/künftige unabhängige CMB-Polarisationsexperimente.
+
+**Stand 13.12.2026:** CB-1B0, CB-1C, CB-1D und CB-1E sind mit publizierter externer Literatur im [`CB-1-Referenzannex v0.1`](cb-1-reference-annex-v0.1.md) belegt (Grundlage: Research Candidate `RES-20261007-D6D8ABE3`, Anlass `EXT-KG-AVI-20261209-001`). Der Annex ist externe Literatur, keine AVI-Evidenz; er enthält keine AVI-Kopplung F(ξ,Φ,W;θ) und keinen β-Fit. CB-1B1 (AVI-spezifisches Forward Model) bleibt **BLOCKED**, CB-1 bleibt **HOLD / theory-gated**.
