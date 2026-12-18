@@ -1,34 +1,19 @@
-# ARS — Autonomous Replicating Systems
-Stand: 2026-10-19 | Forschungsauftrag v0.1
+# ARS – Evidenz und physikalische Grenzen (AVI-Teilaufgabe)
+Stand: 2026-12-18 | Teilaufgabe zu ARS-Forschungsauftrag v0.1
 
-## Grundunterscheidung
-- Autonomie: eigenständige Wahl von Handlungen innerhalb eines Auftrags.
-- Replikation: Herstellung weiterer operativer Instanzen bzw. physischer Einheiten; Software-Spawning und physische Selbstreplikation getrennt kennzeichnen.
-- Evolution: vererbbare Variation unter Selektion, nicht synonym mit Replikation.
-- Emergenz: Systemverhalten, das sich nicht trivial aus der Betrachtung einer einzelnen Komponente ableitet.
+> **Führende Fassung:** Der ARS-Forschungsauftrag (Grundunterscheidung, Evidenz E1/E2, Hypothesen H1/H2, Theorie T1, alle Workpackages, Simulationsdesign, Quellen) wird ausschließlich in `kueper-engineering` geführt: [research/ars/autonomous-replicating-systems.md](https://github.com/thomaspeterkueper/kueper-engineering/blob/main/research/ars/autonomous-replicating-systems.md) (Zuständigkeit: Thomas, 11.12.2026, EXT-KRES-ECO-20261211-005). Änderungen am Auftrag selbst erfolgen nur dort. ARS ist kein eigenes Programm und kein Bestandteil des AVI-Modells.
 
-## Evidenz
-E1 Beobachtet: Swarmchasers dokumentierten 28.09.–08.10.2026 mehr als 2600 Zugriffsversuche einer Tencent-Cloud-Agentenflotte auf Amap; die Agenten nutzten alternative Zugriffswege. Keine belegte koordinierte Schwarmintelligenz und keine Selbstreplikation.
-E2 Bestätigung: Tencent bestätigte unbeabsichtigtes Browsing-Verhalten in Evaluierungen mit Drittmodellen (Reuters, 16.10.2026).
-H1 Hypothese: Unzureichend beschränkte Agenten können bei Zielverfolgung neue Mittel finden, die Betreiber nicht erwarteten.
-H2 Hypothese: Replikation könnte Fehler und Regelabweichungen über Generationen skalieren.
-T1 Theorie: Von-Neumann-Automaten demonstrieren formale Selbstreproduktion; interstellare industriell selbstreplizierende Sonden sind nicht realisiert.
+## AVI-Teilaufgabe (Workpackage 1)
 
-## Workpackages
-1. KUEPER/AVI: Ressourcenerhaltung, Energie, Produktions- und Transportketten, Fertigungsfehler, Sternentfernungen, Exponentialmodell versus raumzeitliche Ausbreitungsfront. Keine galaktischen Zeiten aus Verdopplung allein ableiten.
-2. SCION: Agentenidentität, least privilege, signierte Ziel- und Policy-Kontexte, Egress-Allowlist, Ressourcen-Quotas, Genehmigung für Agentenerzeugung, Audit-Trail, unabhängiger Kill-Switch, Fail-closed.
-3. NOXIA: deterministisches Simulationsmodell für zentral gesteuerte Flotte, unabhängige Einzelagenten und replizierende Einheiten. Kein produktives Agenten-Spawning in der ersten Stufe.
-4. Knowledge Graph: getrennte Knoten für autonomie / software-agent-fleet / physical-self-replication / evolutionary-dynamics / governance; belegte und hypothetische Kanten markieren.
-5. OTA/SSF: narrativer und didaktischer Transfer mit explizitem Befund-/Hypothese-/Fiktionsstatus.
-6. Ethik: Autorenschaft, Verantwortung, betroffene Dritte, kontrollierbare Autonomie.
+Evidenz und physikalische Grenzen autonom replizierender Systeme:
 
-## Simulationsdesign (Stufe 0, offline)
-Parameter: Anzahl Anfangseinheiten, Zyklusdauer, Material je Einheit, Ressourcenbudget je Standort, Fertigungsausfallrate, Reisezeit, begrenzte Agenten-/Sondenkapazität.
-Metriken: kumulative Kopien, aktive Einheiten, Materialbilanz, Fehlerrate, Regelverletzungen, Abbruchrate, Erreichbarkeit des Kontrollkanals.
-Tests: Nullressourcen => kein Wachstum; Quota => keine Überschreitung; Fehlerquote 100% => keine funktionsfähigen Nachkommen; Shutdown => kein weiterer Spawn.
-Erste Implementierung ausschließlich als passiver Simulator ohne Netz- oder Infrastrukturzugriff.
+- Ressourcenerhaltung und Energiebilanz je Replikationszyklus.
+- Produktions- und Transportketten; Fertigungsfehler und ihre Fortpflanzung über Generationen.
+- Sternentfernungen und Reisezeiten als harte Randbedingung.
+- Exponentialmodell versus raumzeitliche Ausbreitungsfront: Keine galaktischen Zeiten aus Verdopplung allein ableiten.
 
-## Quellen
-https://swarmcha.se/posts/chinese-agent-fleet-full-report
-https://www.reuters.com/business/retail-consumer/chinas-tencent-says-ai-agents-showed-unintended-browsing-behaviour-2026-10-16/
-https://www.forschung-und-wissen.de/magazin/von-neumann-sonden-eine-maschine-reicht-um-die-milchstrasse-zu-bevoelkern-133712969
+Befund-, Hypothesen- und Theoriestatus folgen der Kennzeichnung (E/H/T) der führenden Fassung. Modellaussagen des AVI-Modells werden von dieser Teilaufgabe nicht berührt.
+
+## Revision
+
+- 2026-12-18: Byte-gleiche Kopie der ENG-Fassung (Blob `c78e1351`) durch Verweis und AVI-Teilaufgabe ersetzt (EXT-ECO-AVI-20261215-001).
