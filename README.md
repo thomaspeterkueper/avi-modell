@@ -74,6 +74,8 @@ Der erste End-to-End-Lauf des State-Completeness-Manifests liegt mit [`SCM-QFT-G
 
 Der zweite End-to-End-Lauf [`SCM-HYST-001 v0.1`](docs/manifests/SCM-HYST-001-v0.1.md) prüft Hysterese/interne Zustandsvariablen. Gleiche äußere Kontrollen `u_A=u_B` plus unterschiedliche Response erzeugen im reduzierten Modell einen scheinbaren Historieneffekt; nach Aufnahme der internen Standardvariable `m` in `Y=(u,m,...)` gilt jedoch `Ω_A != Ω_B`, Standard-Closure wird wiederhergestellt und `Z` bleibt geschlossen. Ergebnis: **MANIFEST END-TO-END CONTROL #2 PASS**. Neue operative Regel: `Reduced-state equality is not state completeness.` Als dritter Lauf folgt sinnvollerweise OBS-08/OTA-SCI-0094, um statt fehlendem `Y` oder `G` die epistemische Rekonstruktionsunsicherheit `P(Ω|D,M)` end-to-end zu testen.
 
+Die [`Geltungsnotiz Isotopenverhältnisse und kosmologische Epochen v0.1`](docs/isotope-epoch-scope-note-v0.1.md) hält fest, dass AVI-P zu Isotopenverhältnissen und Nukleosynthese-Anteilen keine Aussage macht.
+
 ## Rolle im Ökosystem
 
 AVI-Modell ist Teil des KUEPER-Ökosystems (Ökosystem-Code `AVI`) und die Vertiefung neben dem groben Überblick auf `thomas-kueper.de` (`/grundlagen/avi`). Beide beschreiben dasselbe kosmologische Modell und müssen inhaltlich zusammenpassen.
