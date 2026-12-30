@@ -1,0 +1,11 @@
+{
+  "target": "KRES",
+  "title": "Rückverweis in KRES #30: UMP-DLA-1 ist für AVI kein Prüffall",
+  "reason": "EXT-KRES-AVI-20261226-001 verlangt einen Link in KRES #30. kueper-research war im bearbeitenden Lauf nicht zugänglich.",
+  "requested_change": "In KRES #30 auf https://github.com/thomaspeterkueper/avi-modell/blob/main/docs/ump-dla-1-epoch-scope-note-v0.1.md verweisen und das Ergebnis eintragen: kein Prüffall, keine AVI-Vorhersage.",
+  "expected_result": "KRES #30 enthält den Link und das Ergebnis.",
+  "priority": "low",
+  "parent_task": "EXT-KRES-AVI-20261226-001",
+  "depth": 1,
+  "affects": ["KRES", "AVI"]
+}

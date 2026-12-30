@@ -76,6 +76,8 @@ Der zweite End-to-End-Lauf [`SCM-HYST-001 v0.1`](docs/manifests/SCM-HYST-001-v0.
 
 Die [`Geltungsnotiz Isotopenverhältnisse und kosmologische Epochen v0.1`](docs/isotope-epoch-scope-note-v0.1.md) hält fest, dass AVI-P zu Isotopenverhältnissen und Nukleosynthese-Anteilen keine Aussage macht.
 
+Die [`Geltungsnotiz UMP-DLA-1, Epochenzeit und chemische Entwicklung v0.1`](docs/ump-dla-1-epoch-scope-note-v0.1.md) hält fest, dass sehr metallarmes Gas im frühen Universum für AVI-P kein Prüffall ist.
+
 ## Rolle im Ökosystem
 
 AVI-Modell ist Teil des KUEPER-Ökosystems (Ökosystem-Code `AVI`) und die Vertiefung neben dem groben Überblick auf `thomas-kueper.de` (`/grundlagen/avi`). Beide beschreiben dasselbe kosmologische Modell und müssen inhaltlich zusammenpassen.
