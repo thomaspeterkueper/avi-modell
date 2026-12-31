@@ -74,6 +74,8 @@ Der erste End-to-End-Lauf des State-Completeness-Manifests liegt mit [`SCM-QFT-G
 
 Der zweite End-to-End-Lauf [`SCM-HYST-001 v0.1`](docs/manifests/SCM-HYST-001-v0.1.md) prüft Hysterese/interne Zustandsvariablen. Gleiche äußere Kontrollen `u_A=u_B` plus unterschiedliche Response erzeugen im reduzierten Modell einen scheinbaren Historieneffekt; nach Aufnahme der internen Standardvariable `m` in `Y=(u,m,...)` gilt jedoch `Ω_A != Ω_B`, Standard-Closure wird wiederhergestellt und `Z` bleibt geschlossen. Ergebnis: **MANIFEST END-TO-END CONTROL #2 PASS**. Neue operative Regel: `Reduced-state equality is not state completeness.` Als dritter Lauf folgt sinnvollerweise OBS-08/OTA-SCI-0094, um statt fehlendem `Y` oder `G` die epistemische Rekonstruktionsunsicherheit `P(Ω|D,M)` end-to-end zu testen.
 
+Der [`Minimal Response Algebra Construction Screen v0.1`](docs/minimal-response-algebra-construction-screen-v0.1.md) (MRA-1) prüft fünf mathematische Klassen für eine relationale Response. Ergebnis: **HOLD.** Sparsame Strukturen mit Nullkanälen und festen Verhältnissen existieren, sind aber eingeschränkte Teilfälle einer EFT; `G_rel` und die Auswahlregel sind in AVI nicht hergeleitet. Für einen homogenen isotropen Zustand ohne innere Symmetrie liefert keine der Klassen Verhältnisse aus der Struktur selbst.
+
 Die [`Geltungsnotiz Isotopenverhältnisse und kosmologische Epochen v0.1`](docs/isotope-epoch-scope-note-v0.1.md) hält fest, dass AVI-P zu Isotopenverhältnissen und Nukleosynthese-Anteilen keine Aussage macht.
 
 Die [`Geltungsnotiz UMP-DLA-1, Epochenzeit und chemische Entwicklung v0.1`](docs/ump-dla-1-epoch-scope-note-v0.1.md) hält fest, dass sehr metallarmes Gas im frühen Universum für AVI-P kein Prüffall ist.

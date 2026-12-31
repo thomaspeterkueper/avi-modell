@@ -1,5 +1,7 @@
 # Request: MRA-1 Minimal Response Algebra Construction Screen
 
+Status: done
+
 ## Priorität
 NEXT CORE GATE nach AVI-R1.
 
@@ -36,3 +38,16 @@ Alle Kandidaten reduzieren sich auf Standard-QFT+GR oder generische EFT bzw. ben
 
 ## Output
 docs/minimal-response-algebra-construction-screen-v0.1.md
+
+## Erledigt
+
+2026-12-31 – Claude (Ökosystem-Kreislauf).
+
+## Umgesetzt
+
+**Ergebnis: HOLD.** Bericht: [`docs/minimal-response-algebra-construction-screen-v0.1.md`](../../docs/minimal-response-algebra-construction-screen-v0.1.md), Kontrollrechnung: `experiments/avi-mra-1-screen-0001.py` (synthetische Zahlen).
+
+- Alle fünf Kontrollklassen und alle Pflichtprüfungen bearbeitet (§8 des Berichts).
+- Kein PASS: Niedriger Rang mit fester Richtung und Symmetrieregeln sind sparsamer als eine generische EFT, aber `G_rel` und die Auswahlregel sind nicht unabhängig definiert.
+- Neue Testregel: Mit unbekannten Sensitivitäten prüft eine einzelne Konfiguration nichts; `(m−r)(n−r)` Tests bleiben.
+- **Offen als Modellentscheidung (Thomas):** Legt AVI den relationalen Zustand auf einen homogenen isotropen Skalar ohne innere Symmetrie und ohne andere Auswahlregel fest, wird aus HOLD ein FAIL. Bis dahin gelten die Bedingungen in §10.
