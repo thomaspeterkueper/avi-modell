@@ -121,6 +121,16 @@ Publiziert und etabliert, **ohne** AVI-Annahmen; zulässig als Null-/Vergleichsm
 
 **Grenze:** Diese Relationen legen fest, *welche* Observablen an ein pseudoskalares χ koppeln. Sie enthalten **keine** AVI-Kopplung `F(ξ,Φ,W;θ)`; eine solche bliebe AVI-Postulat und ist Gegenstand des gesperrten CB-1B1.
 
+### 5.1 Dimensionslose Form, zwei Epochen und Standardgrenze (generisch, nicht AVI)
+
+Umformung der ersten Relation oben, kein neuer Inhalt: Mit `ϑ = φ/f` und `g_φγ = c/f` (c dimensionslos, f Normierungsskala) gilt
+
+`β(Emission) = (c/2) [ϑ(heute) − ϑ(Emission)]`.
+
+- **Rekombination und Reionisation:** CMB-Polarisation entsteht in beiden Epochen; die Winkel können verschieden sein: `β_rek = (c/2)[ϑ(heute) − ϑ_rek]`, `β_reion = (c/2)[ϑ(heute) − ϑ_reion]`. In der Differenz `β_rek − β_reion = (c/2)[ϑ_reion − ϑ_rek]` fallen der heutige Feldwert und ein gemeinsamer instrumenteller Winkel heraus [S27]. Ein einziger Winkel β für alle Multipole ist deshalb eine Näherung.
+- **Standardgrenze:** `c → 0` oder `ϑ` konstant ergibt `β = 0`; dann sind die beobachteten Spektren die unrotierten.
+- **Grenze der Aussage:** `c` und `ϑ(a)` sind hier Größen der bekannten axionartigen Vergleichsklasse. Es gibt keine Regel, die sie durch ξ, Φ oder W ersetzt; das wäre CB-1B1.
+
 ## 6. CB-1D – Isotropie-/Anisotropie-Diskriminator
 
 Beobachtungszerlegung: `β(n̂) = β₀ + δβ(n̂)`. Ein isotroper Monopol β₀ und ein anisotropes Feld δβ(n̂) sind getrennte Observablen.
@@ -145,6 +155,22 @@ Publizierte Grenzen auf anisotrope Doppelbrechung. A_CB ist hier durchgehend in 
 2. Jede Variante, die ein δβ(n̂) mit A_CB oberhalb der Grenzen dieser Tabelle impliziert, ist ausgeschlossen bzw. eingeschränkt – unabhängig vom Wert von β₀.
 3. Ein Nachweis von δβ(n̂) ohne kompatiblen Monopol spräche gegen eine rein globale Minimalvariante.
 4. Diese Kriterien betreffen nur Messmuster; eine AVI-Vorhersage für β₀ oder δβ existiert nicht (CB-1B1 BLOCKED).
+
+### 6.1 Wann eine AVI-Variante überhaupt ein δβ(n̂) führen dürfte
+
+Aus `β(n̂) = (c/2)[ϑ(heute) − ϑ(Emission, n̂)]` folgt: Ein richtungsabhängiger Anteil braucht einen Zustand, der am Emissionsort räumlich variiert. Zulässig wäre das nach den bestehenden Gates nur, wenn alle drei Bedingungen **vor** dem Datenvergleich erfüllt sind:
+
+1. Der Zustand besitzt eine unabhängig definierte räumliche Dynamik, nicht nur eine Funktion ξ(a).
+2. Transformations- und Selektionsregel der Photonenkopplung sind hergeleitet ([Operator-Minimality](operator-minimality-selection-rule-v0.1.md) §10).
+3. Das Spektrum `C_L^{ββ}` ist samt Amplitude vorhergesagt und wird an den Grenzen in §6 geprüft, nicht an sie angepasst.
+
+Stand heute ist keine der drei erfüllt. Für AVI ist damit kein δβ(n̂) zulässig.
+
+| Messmuster | Folge für eine rein globale Variante |
+|---|---|
+| β₀ ≠ 0, δβ mit null verträglich | nicht ausgeschlossen, aber auch keine AVI-Evidenz (Vergleichsklasse sagt dasselbe voraus) |
+| β₀ und δβ mit null verträglich | Kopplung nach oben begrenzt |
+| δβ(n̂) gesichert ≠ 0, nach Abzug von §4 | rein globale Variante ausgeschlossen |
 
 ## 7. Quellen
 
@@ -177,6 +203,7 @@ Kürzel wie im Research Candidate `RES-20261007-D6D8ABE3`; vollständige bibliog
 - [S24] LiteBIRD, JCAP 2025(07), 083, arXiv:2503.22322
 - [S25] Pogosian et al., PRD 100, 023507 (2019), arXiv:1904.07855
 - [S26] AliCPT-1-Forecast, arXiv:2510.21221 (2025), Preprint
+- [S27] Sherwin & Namikawa, MNRAS, doi:10.1093/mnras/stac3146, arXiv:2108.09287 (nicht im Candidate; am 31.12.2026 am Abstract geprüft)
 
 ## Revision
 
@@ -188,3 +215,4 @@ Kürzel wie im Research Candidate `RES-20261007-D6D8ABE3`; vollständige bibliog
   - [S14]: Bei A_CB fehlte der Faktor 10⁻⁴. [S16]: inzwischen peer-reviewed, Grenze 1.0 statt 1.08.
   - [S2]: Himmelsanteile 0.92 und 0.62 statt 0.93 und 0.63.
   - Unverändert: Schlussfolgerungen, Nullmodell-Struktur, HOLD und CB-1B1 BLOCKED.
+- v0.1, Ergänzung (31.12.2026), Anlass `EXT-AVI-20260925-cb-forward-model` und `EXT-AVI-20260925-cb-isotropy-discriminator` – Claude (Ökosystem-Kreislauf): §5.1, §6.1 und [S27]. Keine AVI-Kopplung, kein β-Fit; HOLD und CB-1B1 BLOCKED unverändert.
