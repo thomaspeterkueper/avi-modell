@@ -1,0 +1,14 @@
+{
+  "target": "KRES",
+  "title": "Rückverweis in KRES #37: AVI-Notiz zu rotierenden Bezugssystemen liegt vor",
+  "reason": "EXT-KRES-AVI-20261230-001 gehört zur Forschungsaufnahme KRES #37. kueper-research war im bearbeitenden Lauf nicht zugänglich.",
+  "requested_change": "In KRES #37 auf https://github.com/thomaspeterkueper/avi-modell/blob/main/docs/rotational-emf-reference-note-v0.1.md verweisen und den Stand eintragen: für AVI kein Prüffall; S1, S2, S4 und S5 nur im Abstract geprüft.",
+  "expected_result": "KRES #37 enthält den Link und den Stand.",
+  "priority": "low",
+  "parent_task": "EXT-KRES-AVI-20261230-001",
+  "depth": 1,
+  "affects": [
+    "KRES",
+    "AVI"
+  ]
+}

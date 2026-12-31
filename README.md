@@ -80,6 +80,8 @@ Die [`Geltungsnotiz UMP-DLA-1, Epochenzeit und chemische Entwicklung v0.1`](docs
 
 Die [`Geltungsnotiz Dunkle Materie, LZ230616 und Neutronensterne v0.1`](docs/dark-matter-scope-note-v0.1.md) hält fest, dass Direktnachweis-Anomalien und Neutronenstern-Radien für AVI-P kein Prüffall sind.
 
+Die [`Forschungsnotiz Rotierende Bezugssysteme und Strom aus der Erdrotation v0.1`](docs/rotational-emf-reference-note-v0.1.md) ordnet eine Kontroverse der klassischen Elektrodynamik ein; für AVI-P ist sie kein Prüffall.
+
 ## Rolle im Ökosystem
 
 AVI-Modell ist Teil des KUEPER-Ökosystems (Ökosystem-Code `AVI`) und die Vertiefung neben dem groben Überblick auf `thomas-kueper.de` (`/grundlagen/avi`). Beide beschreiben dasselbe kosmologische Modell und müssen inhaltlich zusammenpassen.
