@@ -1,0 +1,11 @@
+{
+  "target": "KRES",
+  "title": "Rückverweis in KRES #31: Dunkle-Materie-Anomalien sind für AVI kein Prüffall",
+  "reason": "EXT-KRES-AVI-20261226-002 verlangt einen Link in KRES #31. kueper-research war im bearbeitenden Lauf nicht zugänglich.",
+  "requested_change": "In KRES #31 auf https://github.com/thomaspeterkueper/avi-modell/blob/main/docs/dark-matter-scope-note-v0.1.md verweisen und das Ergebnis eintragen: kein Prüffall, keine AVI-Vorhersage, auch nicht für Neutronensterne.",
+  "expected_result": "KRES #31 enthält den Link und das Ergebnis.",
+  "priority": "low",
+  "parent_task": "EXT-KRES-AVI-20261226-002",
+  "depth": 1,
+  "affects": ["KRES", "AVI"]
+}
