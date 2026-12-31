@@ -1,6 +1,6 @@
 # AVI – CB-1-Referenzannex: Datenmatrix, Unabhängigkeitsgraph, Nullmodell-Register, Transferrelationen und Isotropie-Diskriminator v0.1
 
-**Stand:** 13. Dezember 2026  
+**Stand:** 31. Dezember 2026 (Erstfassung 13.12.2026; Korrekturen siehe Revision)  
 **Status:** Referenzannex zum [`Cosmic Birefringence Observation Gate v0.1`](cosmic-birefringence-observation-gate-v0.1.md) – **externe Literatur, keine AVI-Evidenz**, keine Kanonänderung, kein β-Fit  
 **Anlass:** [`EXT-KG-AVI-20261209-001`](../external-tasks/done/EXT-KG-AVI-20261209-001.md), [`EXT-KG-AVI-20261209-002`](../external-tasks/done/EXT-KG-AVI-20261209-002.md)  
 **Grundlage:** Research Candidate `RES-20261007-D6D8ABE3` in `kueper-knowledge-graph/research/candidates/` (nicht-kanonisch, recherchiert 07.10.2026)
@@ -22,7 +22,9 @@ Alles in diesem Dokument ist **externe Literatur**. Unverändert bleiben:
 - **CB-1B1 bleibt BLOCKED** (AVI-spezifisches Forward Model, siehe [CB-1A-Screen](cb-1a-parity-odd-operator-screen-v0.1.md) und [Operator-Minimality-Selektionsregel](operator-minimality-selection-rule-v0.1.md)).
 - CB-1 bleibt **HOLD / theory-gated**.
 
-Zahlen stammen aus dem Research Candidate. Prüfstand dieses Laufs: Lonappan, Keating & Arnold (arXiv:2609.09149: β = 0.37 ± 0.12°, χ² = 8.18 / 7, PTE = 0.32, „nicht unabhängige Datenbestätigung“) und Yin et al. (arXiv:2510.25489: Planck- und ACT-Rotationswinkel weichen um > 3σ ab) wurden an der arXiv-Seite nachgeprüft. Alle übrigen Werte sind aus dem Candidate übernommen und in diesem Lauf **nicht einzeln nachgeprüft**.
+Zahlen stammen aus dem Research Candidate. Prüfstand dieses Laufs: Lonappan, Keating & Arnold (arXiv:2609.09149: β = 0.37 ± 0.12°, χ² = 8.18 / 7, PTE = 0.32, „nicht unabhängige Datenbestätigung“) und Yin et al. (arXiv:2510.25489: Planck- und ACT-Rotationswinkel weichen um > 3σ ab) wurden an der arXiv-Seite nachgeprüft.
+
+**Nachprüfung 31.12.2026** (Abstract, bei [S2], [S4], [S9], [S11], [S13], [S14] und [S16] auch der Preprint in Auszügen): Die Hauptwerte zu [S1]–[S9], [S11]–[S16], [S7L] und [S18] sind an der Quelle geprüft; Fehler sind korrigiert (siehe Revision). **Weiter ungeprüft:** der Wert zu POLARBEAR [S10] (im Preprint arXiv:1910.02608 nicht gefunden), die WMAP-9yr-Zeile, die Kalibrationsangabe zu [S17], die Forecasts sowie die Spalten zu Frequenzen, Kalibration und Foreground, soweit der Abstract sie nicht nennt.
 
 ## 2. CB-1E – Datenmatrix isotropes β (publiziert, Stand 2026)
 
@@ -30,10 +32,10 @@ Zahlen stammen aus dem Research Candidate. Prüfstand dieses Laufs: Lonappan, Ke
 
 | Datensatz | Frequenzen | f_sky / Fläche | Observable | β bzw. Grenze | Kalibration | Foreground | Rohdaten geteilt mit | Publikationsstatus |
 |---|---|---|---|---|---|---|---|---|
-| Planck PR3 HFI (Minami & Komatsu 2020) [S3] | 100, 143, 217, 353 GHz | nahezu voll | EB (Kreuzfrequenz) | β = 0.35° ± 0.14° (2.4σ) | Minami-Komatsu (MK): Foreground-EB bricht α↔β | Foreground-EB nicht modelliert | Planck HFI | peer-reviewed (PTEP) |
+| Planck PR3 HFI (Minami & Komatsu 2020) [S3] | 100, 143, 217, 353 GHz | nahezu voll | EB (Kreuzfrequenz) | β = 0.35° ± 0.14° (2.4σ) | Minami-Komatsu (MK): Foreground-EB bricht α↔β | Foreground-EB nicht modelliert | Planck HFI | peer-reviewed (PRL 125, 221301) |
 | Planck PR4/NPIPE (Diego-Palazuelos et al. 2022) [S1] | 100–353 GHz | 0.93 (bis 0.63) | EB | β = 0.30° ± 0.11°; sinkt mit größerer Maske | MK | zwei Foreground-Modelle | **Planck NPIPE** | peer-reviewed (PRL 128, 091302) |
-| Planck PR4 + WMAP 9yr (Eskilt & Komatsu 2022) [S2] | 23–353 GHz | 0.93 / 0.63 | EB (Kreuzfrequenz) | β = 0.342° (+0.094/−0.091) (3.6σ); große Maske 0.37° ± 0.14° | MK, α_i simultan | Staub-EB modelliert | **Planck NPIPE** + WMAP | peer-reviewed (PRD 106, 063503) |
-| Planck PR4 LFI+HFI (Diego-Palazuelos et al. 2022) [S4] | 30/44/70 + 100–353 GHz | variabel | EB, frequenzaufgelöst | β₀ = 0.28° ± 0.09°, n = −0.20 ± 0.41 | MK, 8 Detector Sets | Foreground-EB (filamentär) | **Planck NPIPE** | peer-reviewed (A&A 659, A38) |
+| Planck PR4 + WMAP 9yr (Eskilt & Komatsu 2022) [S2] | 23–353 GHz | 0.92 / 0.62 | EB (Kreuzfrequenz) | β = 0.342° (+0.094/−0.091) (3.6σ); große Maske 0.37° ± 0.14°; Potenzgesetz: β₀ = 0.30° ± 0.10°, n = −0.20 (+0.41/−0.39) | MK, α_i simultan | Staub-EB modelliert | **Planck NPIPE** + WMAP | peer-reviewed (PRD 106, 063503) |
+| Planck PR4 LFI+HFI (Eskilt 2022) [S4] | 30/44/70 + 100–353 GHz | variabel | EB, frequenzaufgelöst | mit Staubmodell (HFI + 70 GHz): β₀ = 0.33° ± 0.12°, n = −0.37 (+0.49/−0.64); alle Bänder ohne Foreground-EB: β₀ = 0.29° (+0.10/−0.11), n = −0.35 (+0.48/−0.47); frequenzunabhängig β = 0.33° ± 0.10° | MK, 8 Detector Sets | Foreground-EB (filamentär) | **Planck NPIPE** | peer-reviewed (A&A 662, A10) |
 | Cosmoglobe DR1 (Eskilt et al. 2023) [S5] | WMAP 23–94 + LFI ≤ 70 GHz | nahezu voll | EB | LFI+WMAP: 0.35° ± 0.70°; ≤ 70 GHz: 0.53° ± 0.28° (1.9σ) | reprozessierte Karten | synchrotrondominiert | reprozessierte WMAP + LFI | peer-reviewed (A&A 675, A9) |
 | Planck PR4 map-space (Sullivan et al. 2025) [S6] | 100–353 GHz | mehrere Cuts | EB/TB im Kartenraum | 0.46° ± 0.04° (stat) ± 0.28° (syst) – **mit keiner Paritätsverletzung konsistent** | keine Miskalibrationskorrektur | Hinweis auf N/S-Hemisphären-Unterschied | **Planck NPIPE** | peer-reviewed (JCAP 06/025) |
 | Planck NPIPE differentiell (Lonappan, Keating & Arnold 2026) [S7L] | 8 Detector-Set-Maps | – | differentieller Kalibrationstest | χ² = 8.18 / 7, PTE = 0.32; bedingte Common-Mode-Rekonstruktion β = 0.37 ± 0.12° | birefringence-blind, MK-Konsistenz | wie MK | **Planck NPIPE** | peer-reviewed (ApJL 1009, L12) |
@@ -59,7 +61,7 @@ Zahlen stammen aus dem Research Candidate. Prüfstand dieses Laufs: Lonappan, Ke
 ```text
 Planck NPIPE-Rohkarten ──┬── Diego-Palazuelos et al. 2022 (PRL)      β = 0.30 ± 0.11°
                          ├── Eskilt & Komatsu 2022 (+WMAP, schwach)  β = 0.342°
-                         ├── Diego-Palazuelos et al. 2022 (A&A)      β₀ = 0.28 ± 0.09°
+                         ├── Eskilt 2022 (A&A)                       β = 0.33 ± 0.10°
                          ├── Sullivan et al. 2025 (map-space)        0.46 ± 0.04 ± 0.28°
                          ├── Bortolami et al. 2022 (anisotrop)
                          └── Lonappan, Keating & Arnold 2026         β = 0.37 ± 0.12° (bedingt)
@@ -86,7 +88,7 @@ Vor jedem Residualclaim (AVI oder andere BSM-Physik) abzuziehen bzw. zu marginal
 | N2 | Minami-Komatsu-Kalibrationspfad | α_i, Foreground-EB-Modell, Maske, Multipolbereich | Foreground rotiert nur um α, CMB um α+β; Ergebnis modellabhängig; differentieller Test [S7L] prüft das Kalibrationsmuster, nicht β | [S3], [S4], [S7L] |
 | N3 | Galaktisches Foreground-EB | Staub-EB-Amplitude/SED; Synchrotron-EB | Staub biast β nach oben; β sinkt mit größerer Maske; Synchrotron-EB mit null kompatibel | [S1], [S6], [S19] |
 | N4 | Intensität-zu-Polarisation-Leakage (I→P) | Leakage-Residualterm | in ACT DR6 marginalisiert | [S7] |
-| N5 | Frequenzgesetz | β_ν = β₀(ν/ν₀)^n | gemessen n = −0.20 ± 0.41 (konsistent mit n = 0; n = −2/Faraday disfavored) | [S4] |
+| N5 | Frequenzgesetz | β_ν = β₀(ν/ν₀)^n | gemessen n = −0.20 (+0.41/−0.39) mit Planck und WMAP [S2], n = −0.37 (+0.49/−0.64) mit Planck allein [S4]; beide konsistent mit n = 0, [S2] benachteiligt n = −2 (Faraday) | [S2], [S4] |
 | N6 | Weitere instrumentelle Systematiken | T→P-Leakage, Kreuzpolarisation, absolute Kalibration | absolute Kalibration dominiert die Systematikfehler | [S6], [S17] |
 
 **Status des Nullmodells:** publiziert, aber selbst **nicht vollständig gelöst** [S6], [S9]. Siehe Verifikationsblock im [Gate](cosmic-birefringence-observation-gate-v0.1.md#verifikationsblock-bedingter-anker-datenabhängigkeit-und-systematikstatus).
@@ -123,15 +125,15 @@ Publiziert und etabliert, **ohne** AVI-Annahmen; zulässig als Null-/Vergleichsm
 
 Beobachtungszerlegung: `β(n̂) = β₀ + δβ(n̂)`. Ein isotroper Monopol β₀ und ein anisotropes Feld δβ(n̂) sind getrennte Observablen.
 
-Publizierte Grenzen auf anisotrope Doppelbrechung:
+Publizierte Grenzen auf anisotrope Doppelbrechung. A_CB ist hier durchgehend in rad² angegeben, `L(L+1)C_L^{αα}/2π = A_CB`; Quellen, die den Faktor 10⁻⁴ in die Definition ziehen (z. B. [S14], Gl. 7), sind umgerechnet:
 
 | Datensatz | Observable | Ergebnis | 95-%-Grenze | Quelle |
 |---|---|---|---|---|
-| Planck PR3/PR4 (Bortolami et al. 2022) | EB/TB-Quadratschätzer, C_L^{αα} | keine Evidenz | A^{αα} < 0.007–0.010 deg² | [S13], peer-reviewed (JCAP 10/028) |
+| Planck PR3/PR4 (Bortolami et al. 2022) | EB/TB-Quadratschätzer, C_L^{αα} | keine Evidenz | A^{αα} < 0.007–0.010 deg² | [S13], peer-reviewed (JCAP 09/075) |
 | SPTpol (Bianchini et al. 2020) | EB-Quadratschätzer | konsistent mit null | L(L+1)C_L^{αα}/2π < 0.10×10⁻⁴ rad² (≈ 0.033 deg²); g_aγ < 4.0×10⁻²/H_I | [S11], peer-reviewed |
-| ACT DR6 (Kramer et al. 2026) | Quadratschätzer L = 15–3000 | A_CB = 0.05 ± 0.06, keine Detektion | A_CB < 0.15 (konservativ 0.52); g_aγ < 4.9×10⁻²/H_I | [S14], Preprint |
+| ACT DR6 (Kramer et al. 2026) | Quadratschätzer L = 15–3000 | A_CB = (0.05 ± 0.06)×10⁻⁴, keine Detektion | A_CB < 0.15×10⁻⁴ (konservativ 0.52×10⁻⁴); g_aγ < 4.9×10⁻²/H_I | [S14], Preprint |
 | SPT-3G (Balkenhol et al. 2025) | B-Mode-Likelihood | keine Detektion | A_CB < 1.2×10⁻⁴ (mit Lensing-Prior < 0.53×10⁻⁴) | [S15], peer-reviewed (OJAp 8) |
-| SPTpol+ACT+POLARBEAR+BICEP (Lonappan et al. 2025) | B-Mode-Kombination | A_CB = 0.42 (+0.40/−0.34)×10⁻⁴ (1.1σ) | < 1.08×10⁻⁴ | [S16], Preprint |
+| SPTpol+ACT+POLARBEAR+BICEP (Lonappan et al. 2025) | B-Mode-Kombination | A_CB = 0.42 (+0.40/−0.34)×10⁻⁴ (1.1σ) | < 1.0×10⁻⁴ (Abstract und Text; eine Tabelle nennt 1.08) | [S16], peer-reviewed (PRD 112, 023555) |
 | BICEP/Keck XVII (2023) | EB/TB-Quadratschätzer | – | absolute Kalibrationsunsicherheit δ → 4δ auf A_CB (≲ 3 %) | [S17], peer-reviewed (ApJ 949, 43) |
 | BICEP/Keck XXI (2026) | multipolabhängige Rotation (EDE) | Schrittfunktion konsistent mit null | Axion-Photon-Kopplung, 68 % CL | [S18], peer-reviewed (PRD 113, 123536) |
 
@@ -150,21 +152,21 @@ Kürzel wie im Research Candidate `RES-20261007-D6D8ABE3`; vollständige bibliog
 
 - [S1] Diego-Palazuelos et al., PRL 128, 091302 (2022), arXiv:2201.07682
 - [S2] Eskilt & Komatsu, PRD 106, 063503 (2022), arXiv:2205.13962
-- [S3] Minami & Komatsu, PTEP 2020(10), 103E02, arXiv:2006.15982
-- [S4] Diego-Palazuelos et al., A&A 659, A38 (2022), arXiv:2201.13347
+- [S3] Minami & Komatsu, PRL 125, 221301 (2020), arXiv:2011.11254 (Messwert); Methode: PTEP 2020(10), 103E02, arXiv:2006.15982
+- [S4] Eskilt, A&A 662, A10 (2022), arXiv:2201.13347
 - [S5] Eskilt et al. (Cosmoglobe), A&A 675, A9 (2023), arXiv:2305.02268
-- [S6] Sullivan et al., JCAP 2025(06), 025
-- [S7] Diego-Palazuelos & Komatsu, PRD 113, L101302 (2026) – ACT DR6
+- [S6] Sullivan et al., JCAP 2025(06), 025, arXiv:2502.07654
+- [S7] Diego-Palazuelos & Komatsu, PRD 113, L101302 (2026) – ACT DR6, arXiv:2509.13654
 - [S7L] Lonappan, Keating & Arnold, ApJL 1009, L12 (2026), arXiv:2609.09149 (im Candidate ebenfalls unter [S7] geführt)
 - [S8] Eskilt, PRD 114, 043553 (2026), arXiv:2608.06480
 - [S9] Yin, Xiong, Kochappan, Lee & Ghosh, JCAP 2026(09), 130, arXiv:2510.25489
 - [S10] POLARBEAR, ApJ 897, 55 (2020)
-- [S11] Bianchini et al. (SPTpol), PRD 102, 083504 (2020), arXiv:2006.00244
+- [S11] Bianchini et al. (SPTpol), PRD 102, 083504 (2020), arXiv:2006.08061
 - [S12] BICEP/Keck XVIII, PRD 111, 063505 (2025), arXiv:2410.12089
-- [S13] Bortolami et al., JCAP 2022(10), 028, arXiv:2206.01635
+- [S13] Bortolami et al., JCAP 2022(09), 075, arXiv:2206.01635
 - [S14] Kramer et al. (ACT), arXiv:2608.27458 (2026), Preprint
 - [S15] Balkenhol et al., OJAp 8 (2025), arXiv:2510.07928
-- [S16] Lonappan et al., arXiv:2504.13154 (2025), Preprint
+- [S16] Lonappan, Keating & Arnold, PRD 112, 023555 (2025), arXiv:2504.13154
 - [S17] BICEP/Keck XVII, ApJ 949, 43 (2023)
 - [S18] BICEP/Keck XXI, PRD 113, 123536 (2026), arXiv:2603.06812
 - [S19] Martire et al. (2022), Sekundärbeleg über [S4]/[S6]
@@ -179,3 +181,10 @@ Kürzel wie im Research Candidate `RES-20261007-D6D8ABE3`; vollständige bibliog
 ## Revision
 
 - v0.1 (13.12.2026): angelegt aus `RES-20261007-D6D8ABE3` für EXT-KG-AVI-20261209-001; §4.1 Verifikationsblock für EXT-KG-AVI-20261209-002 – Claude (Ökosystem-Kreislauf).
+- v0.1, Korrektur (31.12.2026), Anlass `EXT-AVI-20260925-cb-dataset-matrix` und `EXT-AVI-20260925-cb-systematics-nullmodel` – Claude (Ökosystem-Kreislauf). Aus dem Candidate übernommene Fehler, an den Quellen berichtigt:
+  - [S4] ist von Eskilt (A&A 662, A10), nicht von Diego-Palazuelos et al. (A&A 659, A38); Werte ersetzt. `n = −0.20` stammt aus [S2], betrifft auch N5.
+  - [S3]: Der Messwert steht in PRL 125, 221301, das PTEP-Paper beschreibt nur die Methode.
+  - [S11]: arXiv:2006.08061 statt 2006.00244 (fachfremde Arbeit). [S13]: JCAP 09/075 statt 10/028.
+  - [S14]: Bei A_CB fehlte der Faktor 10⁻⁴. [S16]: inzwischen peer-reviewed, Grenze 1.0 statt 1.08.
+  - [S2]: Himmelsanteile 0.92 und 0.62 statt 0.93 und 0.63.
+  - Unverändert: Schlussfolgerungen, Nullmodell-Struktur, HOLD und CB-1B1 BLOCKED.

@@ -1,0 +1,14 @@
+{
+  "target": "KG",
+  "title": "RES-20261007-D6D8ABE3 (Cosmic Birefringence): falsche Zuordnungen und Kennungen berichtigen",
+  "reason": "Bei der Quellenprüfung zu EXT-AVI-20260925-cb-dataset-matrix fielen Fehler im Research Candidate auf, die in den AVI-Annex übernommen worden waren. AVI ist berichtigt, der Candidate liegt im Zuständigkeitsbereich des KG.",
+  "requested_change": "Im Candidate prüfen und berichtigen: (1) [S4] arXiv:2201.13347 ist von Eskilt, A&A 662, A10, nicht Diego-Palazuelos et al.; dort stehen β₀ = 0.33 ± 0.12°, n = −0.37 (+0.49/−0.64) bzw. β₀ = 0.29 (+0.10/−0.11)°, n = −0.35 (+0.48/−0.47). (2) n = −0.20 (+0.41/−0.39) mit β₀ = 0.30 ± 0.10° stammt aus [S2] arXiv:2205.13962; dort f_sky 0.92 und 0.62. (3) [S3]: Messwert 0.35 ± 0.14° aus PRL 125, 221301, arXiv:2011.11254; 2006.15982 ist die Methode. (4) [S11]: arXiv:2006.08061 statt 2006.00244 (fachfremde Arbeit). (5) [S13]: JCAP 2022(09), 075 statt 10/028. (6) [S14]: A_CB-Werte tragen den Faktor 10⁻⁴ (Gl. 7). (7) [S16]: PRD 112, 023555, Grenze < 1.0×10⁻⁴ laut Abstract. (8) [S10]: Wert α+β = −0.61 ± 0.22° im Preprint arXiv:1910.02608 nicht gefunden, Beleg nachreichen oder als ungeprüft kennzeichnen.",
+  "expected_result": "Candidate mit berichtigten Quellen und Revisionsvermerk; Status bleibt non-canonical.",
+  "priority": "medium",
+  "parent_task": "avi-modell/external-tasks/done/EXT-AVI-20260925-cb-dataset-matrix.md",
+  "depth": 1,
+  "affects": [
+    "KG",
+    "AVI"
+  ]
+}
